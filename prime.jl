@@ -39,13 +39,6 @@ function sigma(f,range)
     sum
 end
 
-function pi(f,range)
-    result = 1
-    for i in range
-        result *= f(i)
-    end
-    result
-
 function euler_constant(n)
     sigma(x->1/x,1:n) - log(n)
 end
